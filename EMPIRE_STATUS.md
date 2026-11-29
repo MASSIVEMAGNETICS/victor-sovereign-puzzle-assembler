@@ -1,6 +1,6 @@
 # Empire Status
 
-**Generated:** 2026-11-28T20:55:27.347905+00:00  
+**Generated:** 2026-11-29T21:17:41.806568+00:00  
 **Owner:** `MASSIVEMAGNETICS`  
 **Mode:** `observe-plan-assemble-local`
 
@@ -16,7 +16,7 @@ The daily run observes the lattice, runs Victor's local assembler, writes state,
 |---|---:|
 | Visible repositories | 304 |
 | Canonical repositories visible | 16 |
-| Active in last 14 days | 12 |
+| Active in last 14 days | 11 |
 | Archived | 0 |
 | Private visible | 0 |
 | Open PRs discovered | 78 |
@@ -29,7 +29,7 @@ The daily run observes the lattice, runs Victor's local assembler, writes state,
 | iambandobandz / Empire Router | 11 | 1 | 1 | 8 | 3 |
 | Victor Authority + Continuity | 90 | 5 | 6 | 37 | 3 |
 | Dev-Ville Execution Layer | 6 | 3 | 1 | 7 | 2 |
-| Music + Catalog Engine | 25 | 3 | 3 | 4 | 0 |
+| Music + Catalog Engine | 25 | 3 | 2 | 4 | 0 |
 | B Heard Network | 0 | 0 | 0 | 0 | 0 |
 | Truth Compiler + Revenue | 5 | 1 | 0 | 0 | 0 |
 | Massive Magnetics Frontier R&D | 25 | 3 | 0 | 5 | 0 |
@@ -42,20 +42,20 @@ The attention score is a routing heuristic, not a quality score. It combines str
 | Score | Repository | Pillar | Age | PRs | ~Issues |
 |---:|---|---|---:|---:|---:|
 | 86 | [MASSIVEMAGNETICS/MASSIVEMAGNETICS.github.io](https://github.com/MASSIVEMAGNETICS/MASSIVEMAGNETICS.github.io) | iambandobandz / Empire Router | 0d | 7 | 3 |
-| 77 | [MASSIVEMAGNETICS/dev-ville](https://github.com/MASSIVEMAGNETICS/dev-ville) | Dev-Ville Execution Layer | 11d | 6 | 2 |
-| 76 | [MASSIVEMAGNETICS/victor-sovereign-puzzle-assembler](https://github.com/MASSIVEMAGNETICS/victor-sovereign-puzzle-assembler) | Victor Authority + Continuity | 0d | 3 | 0 |
-| 67 | [MASSIVEMAGNETICS/victor_empire](https://github.com/MASSIVEMAGNETICS/victor_empire) | Victor Authority + Continuity | 12d | 5 | 1 |
-| 66 | [MASSIVEMAGNETICS/victorOS](https://github.com/MASSIVEMAGNETICS/victorOS) | Victor Authority + Continuity | 11d | 2 | 1 |
-| 65 | [MASSIVEMAGNETICS/VICTOR-SSI](https://github.com/MASSIVEMAGNETICS/VICTOR-SSI) | Victor Authority + Continuity | 12d | 10 | 0 |
-| 65 | [MASSIVEMAGNETICS/victor_llm](https://github.com/MASSIVEMAGNETICS/victor_llm) | Victor Authority + Continuity | 13d | 6 | 0 |
-| 62 | [MASSIVEMAGNETICS/the-ai-ear](https://github.com/MASSIVEMAGNETICS/the-ai-ear) | Music + Catalog Engine | 12d | 2 | 0 |
-| 52 | [MASSIVEMAGNETICS/SUNOKILLER](https://github.com/MASSIVEMAGNETICS/SUNOKILLER) | Music + Catalog Engine | 14d | 2 | 0 |
-| 51 | [MASSIVEMAGNETICS/omni](https://github.com/MASSIVEMAGNETICS/omni) | Victor Authority + Continuity | 51d | 2 | 0 |
-| 47 | [MASSIVEMAGNETICS/Victor.AGI](https://github.com/MASSIVEMAGNETICS/Victor.AGI) | Victor Authority + Continuity | 11d | 1 | 0 |
+| 77 | [MASSIVEMAGNETICS/dev-ville](https://github.com/MASSIVEMAGNETICS/dev-ville) | Dev-Ville Execution Layer | 12d | 6 | 2 |
+| 76 | [MASSIVEMAGNETICS/victor-sovereign-puzzle-assembler](https://github.com/MASSIVEMAGNETICS/victor-sovereign-puzzle-assembler) | Victor Authority + Continuity | 1d | 3 | 0 |
+| 67 | [MASSIVEMAGNETICS/victor_empire](https://github.com/MASSIVEMAGNETICS/victor_empire) | Victor Authority + Continuity | 13d | 5 | 1 |
+| 66 | [MASSIVEMAGNETICS/victorOS](https://github.com/MASSIVEMAGNETICS/victorOS) | Victor Authority + Continuity | 12d | 2 | 1 |
+| 65 | [MASSIVEMAGNETICS/VICTOR-SSI](https://github.com/MASSIVEMAGNETICS/VICTOR-SSI) | Victor Authority + Continuity | 13d | 10 | 0 |
+| 65 | [MASSIVEMAGNETICS/victor_llm](https://github.com/MASSIVEMAGNETICS/victor_llm) | Victor Authority + Continuity | 14d | 6 | 0 |
+| 62 | [MASSIVEMAGNETICS/the-ai-ear](https://github.com/MASSIVEMAGNETICS/the-ai-ear) | Music + Catalog Engine | 13d | 2 | 0 |
+| 51 | [MASSIVEMAGNETICS/omni](https://github.com/MASSIVEMAGNETICS/omni) | Victor Authority + Continuity | 52d | 2 | 0 |
+| 47 | [MASSIVEMAGNETICS/Victor.AGI](https://github.com/MASSIVEMAGNETICS/Victor.AGI) | Victor Authority + Continuity | 12d | 1 | 0 |
+| 46 | [MASSIVEMAGNETICS/SUNOKILLER](https://github.com/MASSIVEMAGNETICS/SUNOKILLER) | Music + Catalog Engine | 15d | 2 | 0 |
 | 43 | [MASSIVEMAGNETICS/starpower-core](https://github.com/MASSIVEMAGNETICS/starpower-core) | Music + Catalog Engine | 0d | 0 | 0 |
-| 37 | [MASSIVEMAGNETICS/NexusForge-2.0-](https://github.com/MASSIVEMAGNETICS/NexusForge-2.0-) | Massive Magnetics Frontier R&D | 225d | 3 | 0 |
-| 36 | [MASSIVEMAGNETICS/VICCTORIAN](https://github.com/MASSIVEMAGNETICS/VICCTORIAN) | Victor Authority + Continuity | 225d | 2 | 0 |
-| 35 | [MASSIVEMAGNETICS/shared-intelligence](https://github.com/MASSIVEMAGNETICS/shared-intelligence) | Supporting Lattice | 12d | 1 | 0 |
+| 37 | [MASSIVEMAGNETICS/NexusForge-2.0-](https://github.com/MASSIVEMAGNETICS/NexusForge-2.0-) | Massive Magnetics Frontier R&D | 226d | 3 | 0 |
+| 36 | [MASSIVEMAGNETICS/VICCTORIAN](https://github.com/MASSIVEMAGNETICS/VICCTORIAN) | Victor Authority + Continuity | 226d | 2 | 0 |
+| 35 | [MASSIVEMAGNETICS/shared-intelligence](https://github.com/MASSIVEMAGNETICS/shared-intelligence) | Supporting Lattice | 13d | 1 | 0 |
 
 ## Next Assembly Queue
 
@@ -64,13 +64,13 @@ The attention score is a routing heuristic, not a quality score. It combines str
 3. **P0 — [Review draft PR #59: fix(bheard): make static demo assets reproducible in CI](https://github.com/MASSIVEMAGNETICS/MASSIVEMAGNETICS.github.io/pull/59)** — GitHub marks the pull request as draft.
 4. **P0 — [Review draft PR #43: docs(maintenance): record 2026-11-16 Empire maintenance receipt](https://github.com/MASSIVEMAGNETICS/dev-ville/pull/43)** — GitHub marks the pull request as draft.
 5. **P0 — [Review draft PR #7: fix(security): stop exposing provider keys to the Vite client](https://github.com/MASSIVEMAGNETICS/Victor.AGI/pull/7)** — GitHub marks the pull request as draft.
-6. **P1 — [Triage stale canonical repo: victor-whole](https://github.com/MASSIVEMAGNETICS/victor-whole)** — Canonical repo has not been pushed in 153 days.
-7. **P1 — [Triage stale canonical repo: Victor-Synthetic-Orchestrator](https://github.com/MASSIVEMAGNETICS/Victor-Synthetic-Orchestrator)** — Canonical repo has not been pushed in 99 days.
-8. **P1 — [Triage stale canonical repo: omni](https://github.com/MASSIVEMAGNETICS/omni)** — Canonical repo has not been pushed in 51 days.
-9. **P1 — [Triage stale canonical repo: repo-brain](https://github.com/MASSIVEMAGNETICS/repo-brain)** — Canonical repo has not been pushed in 240 days.
-10. **P1 — [Triage stale canonical repo: victor-os-autodeploy](https://github.com/MASSIVEMAGNETICS/victor-os-autodeploy)** — Canonical repo has not been pushed in 189 days.
+6. **P1 — [Triage stale canonical repo: victor-whole](https://github.com/MASSIVEMAGNETICS/victor-whole)** — Canonical repo has not been pushed in 154 days.
+7. **P1 — [Triage stale canonical repo: Victor-Synthetic-Orchestrator](https://github.com/MASSIVEMAGNETICS/Victor-Synthetic-Orchestrator)** — Canonical repo has not been pushed in 100 days.
+8. **P1 — [Triage stale canonical repo: omni](https://github.com/MASSIVEMAGNETICS/omni)** — Canonical repo has not been pushed in 52 days.
+9. **P1 — [Triage stale canonical repo: repo-brain](https://github.com/MASSIVEMAGNETICS/repo-brain)** — Canonical repo has not been pushed in 241 days.
+10. **P1 — [Triage stale canonical repo: victor-os-autodeploy](https://github.com/MASSIVEMAGNETICS/victor-os-autodeploy)** — Canonical repo has not been pushed in 190 days.
 11. **P1 — Resolve unseen canonical repo: MASSIVEMAGNETICS/suno-killer** — Manifest expects this repository, but authenticated owner/private inventory coverage is incomplete. Verify repository visibility, existence, and canonical role before changing the manifest or attempting recovery.
-12. **P1 — [Triage stale canonical repo: victor-suno-godcore](https://github.com/MASSIVEMAGNETICS/victor-suno-godcore)** — Canonical repo has not been pushed in 103 days.
+12. **P1 — [Triage stale canonical repo: victor-suno-godcore](https://github.com/MASSIVEMAGNETICS/victor-suno-godcore)** — Canonical repo has not been pushed in 104 days.
 
 ## Coverage Warnings
 
